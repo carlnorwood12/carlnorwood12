@@ -2,11 +2,7 @@ Projects in progress..
 
 [R2X Records](https://visual-papaya-319450.framer.app/)
 
-<img src="./r2x-kirby-demo.webp" width="100%" alt="R2X Records Kirby Carousel & Interactive Demo">
-
 <img src="./r2x-footer-demo.webp" width="100%" alt="R2X Records Interactive Footer Demo">
-
-<img src="./r2x-records-demo.webp" width="100%" alt="R2X Records Demo">
 
 [Convert3D](https://service-2d-to-3d-logo-converter-1086826046966.europe-west2.run.app/)
 
